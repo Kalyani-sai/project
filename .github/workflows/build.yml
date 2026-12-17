@@ -1,0 +1,16 @@
+name:  My firt pipeline
+
+
+on:
+ push:
+   branches:
+   -main
+
+
+jobs:
+ tests:
+  run-on : ubuntu-latest
+
+steps:
+  -name: "print hello world"
+   run : echo  "Hello World"
