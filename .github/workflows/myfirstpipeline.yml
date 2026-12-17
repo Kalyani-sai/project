@@ -28,7 +28,7 @@ jobs:
      - name: test
        uses: npm test
 
-     - name: build application background: 
+     - name: build application
        uses: npm run build --if-present 
      
         
