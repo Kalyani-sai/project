@@ -23,13 +23,13 @@ jobs:
          cache: npm
          
      - name: Install dependencies
-       uses: npm ci
+       run: npm ci
 
      - name: test
-       uses: npm test
+       run: npm test
 
      - name: build application
-       uses: npm run build --if-present 
+       run: npm run build --if-present 
      
         
          
